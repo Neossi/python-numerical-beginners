@@ -1,0 +1,32 @@
+name: base
+channels:
+  - defaults
+dependencies:
+  - _anaconda_depends
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - sympy
+  - setuptools
+  - pip
+  - wheel
+  - anaconda-anon-usage
+  - anaconda-catalogs
+  - anaconda-client
+  - anaconda-project
+  - anaconda-navigator==2.6.4
+  - conda
+  - conda-build
+  - conda-content-trust
+  - conda-libmamba-solver
+  - conda-pack
+  - conda-package-handling
+  - conda-package-streaming
+  - conda-token
+  - conda-verify
+  - python.app
+  - conda-forge::pyvista
+  - anaconda-toolbox
+  - pandoc
+prefix: /opt/anaconda3

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Build artifacts
+build/
+*.aux
+*.log
+*.toc
+*.out
+
+# Figures: commit PDFs (stable, small), ignore PNGs (regenerable, large)
+figures/*.png
+# keep figures/*.pdf
+
+# Environment
+.venv/
+env/
